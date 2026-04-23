@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPY Practice - Diego Juarez</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #121a2b;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #3dd6c6;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #0a1020 0%, #111a2e 100%);
+      color: var(--text);
+    }
+    .container {
+      max-width: 920px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid #27324a;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .field {
+      background: #0f1729;
+      border: 1px solid #243252;
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .value {
+      font-size: 16px;
+      color: var(--text);
+    }
+    .footer {
+      color: var(--accent);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>UPY Cloud Practice - Static Site</h1>
+      <p>This page is deployed to Amazon S3 and updated from GitHub Actions.</p>
+      <p class="footer">Author: Diego Juarez</p>
+    </section>
+
+    <section class="card">
+      <h2>Mandatory Personalization</h2>
+      <div class="grid">
+        <article class="field">
+          <div class="label">Your Full Name</div>
+          <div class="value">Diego Juarez</div>
+        </article>
+        <article class="field">
+          <div class="label">Favorite Food</div>
+          <div class="value">Cochinita pibil</div>
+        </article>
+        <article class="field">
+          <div class="label">Hobbies</div>
+          <div class="value">Running, football, coding data projects</div>
+        </article>
+        <article class="field">
+          <div class="label">Fun Fact</div>
+          <div class="value">I built a Streamlit dashboard on ECS for my data engineering class.</div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

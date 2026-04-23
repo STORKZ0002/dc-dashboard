@@ -1,0 +1,12 @@
+infra/terraform.tfvars
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.backup
+
+static-site/infra/terraform.tfvars
+static-site/infra/.terraform/
+static-site/infra/*.tfstate
+static-site/infra/*.tfstate.backup
+
+__pycache__/
+*.pyc
